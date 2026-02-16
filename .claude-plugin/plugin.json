@@ -1,0 +1,13 @@
+{
+  "name": "product-owner",
+  "description": "Product Owner skill for Claude Code. Writes user stories with acceptance criteria, manages backlogs, applies prioritization frameworks (RICE, MoSCoW, WSJF), and plans releases. Includes slash commands: /user-story, /backlog-prioritize.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CrashBytes",
+    "url": "https://crashbytes.ai"
+  },
+  "homepage": "https://crashbytes.ai/tutorials/building-claude-code-skills-scrum-master-anthropic-2026",
+  "repository": "https://github.com/CrashBytes/claude-product-owner",
+  "license": "Apache-2.0",
+  "keywords": ["product-owner", "user-stories", "backlog", "prioritization", "agile", "acceptance-criteria"]
+}
